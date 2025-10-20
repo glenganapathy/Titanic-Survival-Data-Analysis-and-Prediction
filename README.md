@@ -83,7 +83,7 @@ To run this project locally, please follow these steps:
 1. **Clone the Repository**
 
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/glenganapathy/Titanic-Survival-Data-Analysis-and-Prediction.git
    cd titanic-survival-challenge
    ```
 
@@ -133,6 +133,7 @@ The project is organized as a standard multi-page Streamlit application:
 │   └── model_creation.ipynb  # Notebook showing model training steps
 ├── requirements.txt            # Project dependencies
 └── README.md                   # This file
+└── .gitignore			# The gitignore file
 ```
 
 ---
