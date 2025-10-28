@@ -22,14 +22,20 @@ This is the main interactive page where users can input their own details to get
 
 ### 2. Global Insights (EDA Dashboard)
 
-An exploratory data analysis (EDA) page that provides a deep dive into the entire Titanic dataset.
+An interactive **Exploratory Data Analysis (EDA)** dashboard that offers a comprehensive overview of the Titanic dataset, enabling users to uncover meaningful trends and correlations.
 
-- **Advanced Feature Engineering:** On-the-fly creation of new features like **Passenger Title** (from names) and **Family Size** for deeper analysis.
-- **Interactive Visualizations:** A rich dashboard of charts built with Plotly, including:
-  - Survival rates by gender, class, passenger title, and family size.
-  - Interactive histograms for age and fare distribution.
-  - A world map showing passenger counts by their port of embarkation.
-- **Filterable Raw Data:** The full, cleaned dataset is available for inspection in an interactive table.
+- **Advanced Feature Engineering:**  
+  Automatically generates insightful new features such as **Passenger Title** (extracted from names) and **Family Size**, enhancing the quality and depth of analysis.
+
+- **Interactive Visual Analytics:**  
+  A dynamic Plotly-powered dashboard featuring:
+  - Survival rates segmented by **gender**, **class**, **passenger title**, and **family size**.  
+  - Interactive **age** and **fare distribution** histograms for deeper demographic insights.  
+  - A **geospatial map** visualizing passenger counts by their **port of embarkation**.
+
+- **Filterable Data Explorer:**  
+  Provides access to the fully processed dataset through an interactive, filterable data table — perfect for exploring patterns and validating insights.
+
 
 ### 3. Model Deep Dive (Performance Report)
 
