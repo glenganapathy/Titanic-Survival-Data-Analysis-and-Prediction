@@ -1,6 +1,7 @@
 # Titanic Survival Challenge
 
-This project is an interactive, multi-page web application built with Streamlit that allows users to predict their survival chances on the R.M.S. Titanic. It combines a machine learning model with a rich, exploratory data analysis interface to provide a comprehensive and engaging data science experience.
+An interactive, multi-page Streamlit web app that predicts a passenger’s survival chances aboard the R.M.S. Titanic using a trained Random Forest machine learning model.
+The app blends predictive analytics, data visualization, and explainable AI into one engaging experience.
 
 ---
 
@@ -62,6 +63,15 @@ A Random Forest was an excellent choice for this project because it is:
 - **Powerful:** It consistently achieves high accuracy on a wide range of classification problems.
 - **Versatile:** It handles a mix of numerical and categorical data well.
 - **Interpretable:** It provides a direct way to measure **feature importance**, which we use throughout the app to explain what factors mattered most to the model.
+
+---
+
+## Why This Project Matters
+
+- Demonstrates how machine learning can be applied to real-world scenarios using an intuitive web interface.  
+- Helps users explore how factors like age, class, and gender affected Titanic survival outcomes.  
+- Serves as a practical example for learning data analysis, feature engineering, and model interpretability.  
+- Provides a complete, interactive experience combining prediction, exploration, and model evaluation.
 
 ---
 
